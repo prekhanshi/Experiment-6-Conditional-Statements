@@ -14,8 +14,15 @@ To understand how program execution changes based on conditions.
 
 # Theory
 
-Conditional statements in Python enable a program to execute specific blocks of code depending on whether a condition evaluates to true or false. These statements work by checking Boolean expressions and directing the program flow accordingly.
+Conditional statements form the foundation of decision-making in Python programming. They allow a program to choose different paths of execution based on whether specific conditions are satisfied. Each condition is expressed as a Boolean expression that evaluates to either True or False.
 
+When a condition evaluates to True, the corresponding block of code is executed. If it evaluates to False, that block is skipped, and the program moves on to check the next condition or execute an alternative block. This mechanism enables programs to react dynamically to user input and varying data.
+
+Python supports several types of conditional statements, including if, if-else, and if-elif-else. These structures make it possible to handle single conditions, two-way decisions, and multiple decision paths within a program. By combining conditional statements with logical operators such as and, or, and not, programmers can create complex decision-making logic.
+
+The use of proper indentation in Python is essential, as it defines the scope of conditional blocks. Correct indentation ensures that the intended statements are executed when a condition is met.
+
+Overall, conditional statements improve the flexibility, clarity, and efficiency of a program. They are widely used in validating input, performing comparisons, controlling workflows, and building intelligent applications that respond differently under various circumstances.
 By using conditional statements, programs can make logical decisions, improve readability, and handle multiple scenarios efficiently.
 
 # Types of Conditional Statements
